@@ -1,0 +1,7 @@
+{
+    "name": "ThePixiDust",
+    "description": "A visually stunning e-commerce platform for handmade, custom press-on nails with an interactive design builder and AI assistant.",
+    "requestFramePermissions": [
+        "camera"
+    ]
+}
